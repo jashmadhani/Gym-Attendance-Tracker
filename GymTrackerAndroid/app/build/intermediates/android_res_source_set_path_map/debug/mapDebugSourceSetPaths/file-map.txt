@@ -1,7 +1,0 @@
-com.jashmadhani.gymtracker.app-pngs-0 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/build/generated/res/pngs/debug
-com.jashmadhani.gymtracker.app-updated_navigation_xml-1 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/build/generated/updated_navigation_xml/debug
-com.jashmadhani.gymtracker.app-packageDebugResources-2 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-com.jashmadhani.gymtracker.app-packageDebugResources-3 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-com.jashmadhani.gymtracker.app-debug-4 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/build/intermediates/merged_res/debug/mergeDebugResources
-com.jashmadhani.gymtracker.app-debug-5 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/src/debug/res
-com.jashmadhani.gymtracker.app-main-6 /Users/jashmadhani/Desktop/Personal Projects/Gym Attendence Tracker/GymTrackerAndroid/app/src/main/res

@@ -1,0 +1,47 @@
+# ---------- macOS ----------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ---------- Xcode / iOS ----------
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+
+# CocoaPods / Carthage (unused today, kept for safety)
+Pods/
+Carthage/Build/
+
+# ---------- Android / Gradle ----------
+.gradle/
+build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+local.properties
+.cxx/
+
+# Keystores — never commit signing material
+*.jks
+*.keystore
+
+# ---------- IDEs ----------
+.idea/
+*.iml
+.vscode/
