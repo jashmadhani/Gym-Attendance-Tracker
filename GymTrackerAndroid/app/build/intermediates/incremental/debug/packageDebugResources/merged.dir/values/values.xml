@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_bg">#3B82F6</color>
+    <string name="app_name">GymTracker</string>
+    <style name="Theme.GymTracker" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

@@ -12,6 +12,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material.icons.outlined.Circle
 import androidx.compose.material3.*
@@ -268,7 +269,7 @@ private fun UserManagementContent(vm: AppViewModel, onBack: () -> Unit) {
         topBar = {
             TopAppBar(
                 title = { Text("Manage Users") },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBack, "Back") } },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") } },
                 actions = { IconButton(onClick = { showAddDialog = true }) { Icon(Icons.Default.Add, "Add") } }
             )
         }
@@ -352,7 +353,7 @@ private fun TeamManagementContent(vm: AppViewModel, onBack: () -> Unit) {
         topBar = {
             TopAppBar(
                 title = { Text("Teams") },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBack, "Back") } },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") } },
                 actions = {
                     IconButton(
                         onClick = { showTeamForm = true },

@@ -21,7 +21,6 @@ import com.jashmadhani.gymtracker.util.daysBetween
 import com.jashmadhani.gymtracker.util.shortDateString
 import com.jashmadhani.gymtracker.viewmodel.AppViewModel
 import java.time.Instant
-import java.time.LocalDate
 import java.time.ZoneOffset
 
 @OptIn(ExperimentalMaterial3Api::class)
